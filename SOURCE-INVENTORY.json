@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
-  "sdkVersion": "0.1.0-preview.7.1",
-  "sourceFilesSha256": "85dcfcb3e608db9819547ce8bf37ec67a6417b0b95b51605bb4af13c2c0c2ac4",
-  "review": "Record stable and preview publication channel behavior in the release tooling",
+  "sdkVersion": "0.1.0-preview.7.2",
+  "sourceFilesSha256": "7c195aa08f6206563d3ae9371d49938dff1add7dcc359a69f7ba7a1744524d45",
+  "review": "Align reviewed SDK source and public runtime lock with core preview.7.2.",
   "scope": "Current reviewed SDK wrapper source bytes only; this inventory is not build, artifact, device or parity acceptance evidence.",
   "historicalOrigin": {
     "path": "ORIGIN.json",
@@ -119,32 +119,32 @@
     },
     {
       "path": "PUBLIC-RELEASE.en.md",
-      "sha256": "62e27e5056e279f84cab1860534c8f8071e314751facdb55b14f4ce32934a5ad",
+      "sha256": "01834fdb8b2b32354b3923a9b83c5f97247b994c78e1783e26375894fb88732b",
       "size": 4476,
       "mode": "100644"
     },
     {
       "path": "PUBLIC-RELEASE.md",
-      "sha256": "8551ab5eae2b2640e8d2ba2b05db380096c147f8cde9bc797d338922ecfbcc99",
+      "sha256": "c568b4f186e510b559d8081e6cdb5868dc88915b81520d7229edd16c18a33a2f",
       "size": 4011,
       "mode": "100644"
     },
     {
       "path": "Package.swift",
-      "sha256": "8d1ea376af22733fa49608446ee7ff1dc79b7dfee46028791afab71f9745d08a",
+      "sha256": "bde5a8c6de75c5b176bc438a3d9a3bc4a5120130031cf1b5fb1f9779b8a597da",
       "size": 1595,
       "mode": "100644"
     },
     {
       "path": "README.en.md",
-      "sha256": "c86b580663acb3b3b42cca8d4d144617ea4768f8d2fca8136b0dd78dd8e049a4",
-      "size": 16096,
+      "sha256": "215f036475e7a07b18dad5430ecb84c5118963359261edd41f3508e1e3d49558",
+      "size": 14944,
       "mode": "100644"
     },
     {
       "path": "README.md",
-      "sha256": "583ad73f64811abedba6f259e8f80582f52701a50970f8513083dc552991993c",
-      "size": 14185,
+      "sha256": "c38bd9a88a12f6a5d6f0fd59bdc0997b505ac6b76ce8fab54dc2ab8413d9cf65",
+      "size": 13332,
       "mode": "100644"
     },
     {
@@ -281,7 +281,7 @@
     },
     {
       "path": "WeappContainer.podspec",
-      "sha256": "954b773f0d6eb49e90a4954b42434a3843e9e89208cde81b19f1895548e19449",
+      "sha256": "cde857b0f9919103470fca658566eb1dad09ba6c6b60320aff4327cf65f891c4",
       "size": 1218,
       "mode": "100644"
     },
@@ -323,8 +323,8 @@
     },
     {
       "path": "documentation.json",
-      "sha256": "2b997bd4a8d2edceea1a62f8ece94b65a02b12792d64d411e8987bd50a3fe12e",
-      "size": 6714,
+      "sha256": "e491e673cf8c08a12c44c792f3740be5dbce01ab30dfbac7534bb81bdbd7e932",
+      "size": 6766,
       "mode": "100644"
     },
     {
@@ -413,13 +413,13 @@
     },
     {
       "path": "package.json",
-      "sha256": "3973d730c2e857f4f6a9ab66f7f25a139bb8579f3395465ce08f307396e23ff1",
+      "sha256": "96344ad28a42c777a6816ea52fdfe1c762d2bf6b55eb0b149144259a021ae36f",
       "size": 910,
       "mode": "100644"
     },
     {
       "path": "release-assets.json",
-      "sha256": "9b83c67c71ddeb047594c1838f8bddcb8a0c78f233b1a4e51c71de02ba037526",
+      "sha256": "fb5eae6aeab1c0f3429c2663aa0d0b2598fd84080d1cf078304b453bc22c3a50",
       "size": 687,
       "mode": "100644"
     },
@@ -515,7 +515,7 @@
     },
     {
       "path": "test/public-release.test.mjs",
-      "sha256": "56d2b2590139335f6b8dd49e65031b07695e3e24c5edc7adfa8f667b2ab21818",
+      "sha256": "49f5905526120663a9ef449af4c2b98af431af0fd09b5fc34e1303eb416e4848",
       "size": 6618,
       "mode": "100644"
     },
@@ -611,7 +611,7 @@
     },
     {
       "path": "tools/native-input.mjs",
-      "sha256": "b367aacbbc21989c91e07f68536cc45cf14b92b6f48a14e4e70ac5d77fc623a2",
+      "sha256": "30364c9d9aeb62de2f6bfc97c485b6bf02dfaf04d08e25bc063af5d45b9ef8d9",
       "size": 12573,
       "mode": "100644"
     },
@@ -641,7 +641,7 @@
     },
     {
       "path": "tools/runtime-artifacts.mjs",
-      "sha256": "78855428f39a8ccac151f5c6e7ff1f89791ce39ebf3b242546167b7ee10e37df",
+      "sha256": "1c9d4c423648a6a7530648071dca0f4c2061f4753ba5c5894bee1ae55c9d8b44",
       "size": 21000,
       "mode": "100644"
     },
