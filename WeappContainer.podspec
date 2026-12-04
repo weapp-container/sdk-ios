@@ -5,7 +5,7 @@ Pod::Spec.new do |s|
   s.homepage = 'https://github.com/weapp-container/sdk-ios'
   s.license = { :type => 'Apache-2.0', :file => 'LICENSE' }
   s.author = 'Weapp Container contributors'
-  s.source = { :http => 'https://github.com/weapp-container/sdk-ios/releases/download/v0.1.0-preview.7.2/WeappContainer-0.1.0-preview.7.2.zip', :sha256 => '2675a4da84570ca6e38eb7ba400faa72fbe23b5fdef6f03ec85bb9a778a01ce7', :flatten => true }
+  s.source = { :http => 'https://github.com/weapp-container/sdk-ios/releases/download/v0.1.0-preview.7.2/WeappContainer-0.1.0-preview.7.2.zip', :sha256 => '61195dba53d69f5070d58b15078282f8832f265fce704a5f2b40810731082ffe', :flatten => true }
   s.platform = :ios, '16.0'
   s.swift_version = '5.9'
   s.module_name = 'WeappContainer'

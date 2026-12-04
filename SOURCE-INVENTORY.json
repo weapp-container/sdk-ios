@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "sdkVersion": "0.1.0-preview.7.2",
-  "sourceFilesSha256": "ba068d9d7e02ec8934a686c1a70d94d221daf99528d92cc6e3bcee4d4f3c8f70",
-  "review": "Pin the public preview 7.2 runtime release",
+  "sourceFilesSha256": "f25303d3ffcdff0a8613c57be89841a1e4a39b5f4d9113e973b9ba77dfde3117",
+  "review": "Pin the verified public iOS preview 7.2 archives",
   "scope": "Current reviewed SDK wrapper source bytes only; this inventory is not build, artifact, device or parity acceptance evidence.",
   "historicalOrigin": {
     "path": "ORIGIN.json",
@@ -131,7 +131,7 @@
     },
     {
       "path": "Package.swift",
-      "sha256": "bde5a8c6de75c5b176bc438a3d9a3bc4a5120130031cf1b5fb1f9779b8a597da",
+      "sha256": "b5fb3435fe2a83f9bdce6ab189e707b275890a746e616b1c5c669383208f7b6f",
       "size": 1595,
       "mode": "100644"
     },
@@ -281,7 +281,7 @@
     },
     {
       "path": "WeappContainer.podspec",
-      "sha256": "cde857b0f9919103470fca658566eb1dad09ba6c6b60320aff4327cf65f891c4",
+      "sha256": "f6cecbdbacab14bc22dfcbc2784ba0d4dd08283bcf236b67a68a83798299b711",
       "size": 1218,
       "mode": "100644"
     },
@@ -419,7 +419,7 @@
     },
     {
       "path": "release-assets.json",
-      "sha256": "fb5eae6aeab1c0f3429c2663aa0d0b2598fd84080d1cf078304b453bc22c3a50",
+      "sha256": "5268e5def34f9eef4eaddb35bca8f5212d4894a77eaa9056a510bdd27e47442d",
       "size": 687,
       "mode": "100644"
     },
