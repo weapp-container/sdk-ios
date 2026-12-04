@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "sdkVersion": "0.1.0-preview.7.2",
-  "sourceFilesSha256": "7c195aa08f6206563d3ae9371d49938dff1add7dcc359a69f7ba7a1744524d45",
-  "review": "Align reviewed SDK source and public runtime lock with core preview.7.2.",
+  "sourceFilesSha256": "ba068d9d7e02ec8934a686c1a70d94d221daf99528d92cc6e3bcee4d4f3c8f70",
+  "review": "Pin the public preview 7.2 runtime release",
   "scope": "Current reviewed SDK wrapper source bytes only; this inventory is not build, artifact, device or parity acceptance evidence.",
   "historicalOrigin": {
     "path": "ORIGIN.json",
@@ -137,13 +137,13 @@
     },
     {
       "path": "README.en.md",
-      "sha256": "215f036475e7a07b18dad5430ecb84c5118963359261edd41f3508e1e3d49558",
-      "size": 14944,
+      "sha256": "5730a8cdf58fda5c33503a5b063e0a2cb6bc8f73a4e619373bbc5036bd4e9b88",
+      "size": 14997,
       "mode": "100644"
     },
     {
       "path": "README.md",
-      "sha256": "c38bd9a88a12f6a5d6f0fd59bdc0997b505ac6b76ce8fab54dc2ab8413d9cf65",
+      "sha256": "d4d94421dc7ff9a598f0dd1cb5d704a0d5eff1ec50bfd093dc51f458e90647d9",
       "size": 13332,
       "mode": "100644"
     },
@@ -323,8 +323,8 @@
     },
     {
       "path": "documentation.json",
-      "sha256": "e491e673cf8c08a12c44c792f3740be5dbce01ab30dfbac7534bb81bdbd7e932",
-      "size": 6766,
+      "sha256": "1037814bb865cd132aa79df2f0abe81d9b5a1781f0fb903bed0b5df5b9e790fb",
+      "size": 6755,
       "mode": "100644"
     },
     {
@@ -432,6 +432,12 @@
     {
       "path": "runtime-artifacts.0.1.0-preview.7.1.lock.json",
       "sha256": "9545f9922a1f9658d1ff724d78296f1434f3b20475ac9fd1afdfbaf7addb3e93",
+      "size": 3377,
+      "mode": "100644"
+    },
+    {
+      "path": "runtime-artifacts.0.1.0-preview.7.2.lock.json",
+      "sha256": "a18d56e418cd775ae2a9f8de91849f0ee48743bab93f34ef38f918cdcd9b3e3a",
       "size": 3377,
       "mode": "100644"
     },

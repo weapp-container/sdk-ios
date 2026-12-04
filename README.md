@@ -5,7 +5,7 @@
 <a id="public-distribution-candidate-preview7"></a>
 ## 公开发行候选：preview.7
 
-核心 prerelease `runtime-v0.1.0-preview.7.2` 已包含可匿名下载的 iOS SDK tarball，SHA-256 为 `bcb142018b078663533ff988b6288208ecb1834fb126de90b1a678aa2beaa6cf`。独立 `sdk-ios` GitHub release、SwiftPM 和 CocoaPods Trunk `.7.1` 入口仍未发布，因此下方公开安装元数据当前不可用。当前仍是预览版，没有稳定版。状态见[SDK 发行状态](https://github.com/weapp-container/weapp-container/blob/main/docs/public-sdk-release.md)。
+核心 prerelease `runtime-v0.1.0-preview.7.2` 已包含可匿名下载的 iOS SDK tarball，SHA-256 为 `bcb142018b078663533ff988b6288208ecb1834fb126de90b1a678aa2beaa6cf`。独立 `sdk-ios` GitHub release、SwiftPM 和 CocoaPods Trunk `.7.2` 入口仍未发布，因此下方公开安装元数据当前不可用。当前仍是预览版，没有稳定版。状态见[SDK 发行状态](https://github.com/weapp-container/weapp-container/blob/main/docs/public-sdk-release.md)。
 
 版本 `0.1.0-preview.7.2`；iOS 16+，Xcode 27.2+（Swift 5.9 语言模式）；包含 arm64 真机和 arm64/x86_64 模拟器。核心发行页提供[配套 iOS SDK 归档](https://github.com/weapp-container/weapp-container/releases/download/runtime-v0.1.0-preview.7.2/ios-sdk-0.1.0-preview.7.2-ios-universal.tar.gz)，SHA-256 为 `bcb142018b078663533ff988b6288208ecb1834fb126de90b1a678aa2beaa6cf`。
 
@@ -18,7 +18,7 @@ target 'YourApp' do
 end
 ```
 
-独立 `sdk-ios` GitHub release 和 CocoaPods Trunk `.7.1` 入口尚未发布，`Package.swift` 与 podspec 中的远程 URL 当前不可用。上述本地归档路径不依赖这些远程入口。
+独立 `sdk-ios` GitHub release 和 CocoaPods Trunk `.7.2` 入口尚未发布，`Package.swift` 与 podspec 中的远程 URL 当前不可用。上述本地归档路径不依赖这些远程入口。
 
 [开发文档](https://container.weapp.dev/docs/) · [源码构建](https://github.com/weapp-container/weapp-container/blob/main/docs/sdk-source-build.md) · [API 与协议](https://github.com/weapp-container/sdk-contract/blob/main/README.md)
 
@@ -188,7 +188,7 @@ node tools/prepare-runtime.mjs
 node tools/prepare-runtime.mjs --artifact-dir /absolute/runtime-archives
 ```
 
-工具按 [当前公开锁](runtime-artifacts.0.1.0-preview.7.2.lock.json) 校验 **0.1.0-preview.7.2**、ABI 1、架构、大小和 SHA-256，安装到 `.runtime/install/native` 和 `.runtime/install/licenses`。缺少归档、无下载权限或校验不符时会失败；已有安装在失败时保留。锁文件中的 pin 不代表运行库可公开下载。
+工具按 [当前公开锁](runtime-artifacts.0.1.0-preview.7.2.lock.json) 校验 **0.1.0-preview.7.2**、ABI 1、架构、大小和 SHA-256，安装到 `.runtime/install/native` 和 `.runtime/install/licenses`。归档可从核心预览发行页匿名下载，安装器仍会逐项验证大小、SHA-256 和许可文件；校验失败时已有安装会保留。
 
 自定义归档清单使用 `--manifest /absolute/reviewed-lock.json`。慢速网络可通过 `WEAPP_CONTAINER_RUNTIME_TIMEOUT_MS` 调整下载超时，范围为 `1`–`3600000` 毫秒，默认 15 分钟。
 

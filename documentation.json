@@ -56,7 +56,7 @@
         "path": "PUBLIC-RELEASE.md"
       },
       "reviewedChineseSummary": "公开预览发行 0.1.0-preview.7.2",
-      "reviewedChineseSha256": "8551ab5eae2b2640e8d2ba2b05db380096c147f8cde9bc797d338922ecfbcc99",
+      "reviewedChineseSha256": "c568b4f186e510b559d8081e6cdb5868dc88915b81520d7229edd16c18a33a2f",
       "legacyHeadingIds": []
     },
     {
@@ -68,8 +68,8 @@
         "repository": "weapp-container/sdk-ios",
         "path": "README.md"
       },
-      "reviewedChineseSummary": "普通用户使用公开 iOS SDK 归档，历史归档命令仅供维护者使用",
-      "reviewedChineseSha256": "f7d0ecaf25757d559057d76af173706d83f687dcd648005e6b95fd66d81cd77c",
+      "reviewedChineseSummary": "iOS 预览归档可匿名下载，独立发行入口的状态已明确",
+      "reviewedChineseSha256": "d4d94421dc7ff9a598f0dd1cb5d704a0d5eff1ec50bfd093dc51f458e90647d9",
       "legacyHeadingIds": []
     },
     {

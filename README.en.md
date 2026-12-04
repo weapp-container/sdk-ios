@@ -5,7 +5,7 @@
 <a id="公开发行候选preview7"></a>
 ## Public distribution candidate: preview.7
 
-The core prerelease `runtime-v0.1.0-preview.7.2` contains an anonymously downloadable iOS SDK tarball with SHA-256 `bcb142018b078663533ff988b6288208ecb1834fb126de90b1a678aa2beaa6cf`. The standalone `sdk-ios` GitHub release, SwiftPM and CocoaPods Trunk `.7.1` entries are still unpublished, so the public installation metadata below is currently unavailable. This remains a prerelease, with no stable version available. See the [SDK release status](https://github.com/weapp-container/weapp-container/blob/main/docs/public-sdk-release.en.md).
+The core prerelease `runtime-v0.1.0-preview.7.2` contains an anonymously downloadable iOS SDK tarball with SHA-256 `bcb142018b078663533ff988b6288208ecb1834fb126de90b1a678aa2beaa6cf`. The standalone `sdk-ios` GitHub release, SwiftPM and CocoaPods Trunk `.7.2` entries are still unpublished, so the public installation metadata below is currently unavailable. This remains a prerelease, with no stable version available. See the [SDK release status](https://github.com/weapp-container/weapp-container/blob/main/docs/public-sdk-release.en.md).
 
 Version `0.1.0-preview.7.2` requires iOS 16+ and Xcode 27.2+ (Swift 5.9 language mode). It covers arm64 devices and arm64/x86_64 simulators. The core release provides the matching [iOS SDK archive](https://github.com/weapp-container/weapp-container/releases/download/runtime-v0.1.0-preview.7.2/ios-sdk-0.1.0-preview.7.2-ios-universal.tar.gz), with SHA-256 `bcb142018b078663533ff988b6288208ecb1834fb126de90b1a678aa2beaa6cf`.
 
@@ -18,7 +18,7 @@ target 'YourApp' do
 end
 ```
 
-The standalone `sdk-ios` GitHub release and CocoaPods Trunk `.7.1` entry have not been published, so the remote URLs in `Package.swift` and the podspec are currently unavailable. The local archive path above does not depend on those remote entries.
+The standalone `sdk-ios` GitHub release and CocoaPods Trunk `.7.2` entry have not been published, so the remote URLs in `Package.swift` and the podspec are currently unavailable. The local archive path above does not depend on those remote entries.
 
 [Documentation](https://container.weapp.dev/en/docs/) · [Build from source](https://github.com/weapp-container/weapp-container/blob/main/docs/sdk-source-build.en.md) · [APIs and contracts](https://github.com/weapp-container/sdk-contract/blob/main/README.en.md)
 
@@ -187,7 +187,7 @@ To use authorized offline archives:
 node tools/prepare-runtime.mjs --artifact-dir /absolute/runtime-archives
 ```
 
-The tool validates **0.1.0-preview.7.2**, ABI 1, architectures, sizes, and SHA-256 against the [current public lock](runtime-artifacts.0.1.0-preview.7.2.lock.json), then installs under `.runtime/install/native` and `.runtime/install/licenses`. Missing archives, denied access, or integrity mismatches fail while preserving an existing installation. A lock pin does not imply public downloads.
+The tool validates **0.1.0-preview.7.2**, ABI 1, architectures, sizes, and SHA-256 against the [current public lock](runtime-artifacts.0.1.0-preview.7.2.lock.json), then installs under `.runtime/install/native` and `.runtime/install/licenses`. The archives are anonymously downloadable from the core prerelease. The installer still verifies their sizes, SHA-256 values, and license files, preserving an existing installation if validation fails.
 
 Select a custom reviewed manifest with `--manifest /absolute/reviewed-lock.json`. `WEAPP_CONTAINER_RUNTIME_TIMEOUT_MS` adjusts download timeouts from `1` to `3600000` milliseconds; the default is 15 minutes.
 
