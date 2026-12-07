@@ -18,8 +18,8 @@ export function makeProject(directory, bundle, { cocoapods = false } = {}) {
   const sourcePhase = source => add(`isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (${build(source)}); runOnlyForDeploymentPostprocessing = 0;`);
   const framework = files => add(`isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (${files.join(',')}); runOnlyForDeploymentPostprocessing = 0;`);
   const resources = add(`isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (${build(resource)}); runOnlyForDeploymentPostprocessing = 0;`);
-  const configList = settings => {
-    const debug = add(`isa = XCBuildConfiguration; name = Debug; buildSettings = {${settings}};`);
+  const configList = (settings, debugSettings = '') => {
+    const debug = add(`isa = XCBuildConfiguration; name = Debug; buildSettings = {${settings}${debugSettings}};`);
     const release = add(`isa = XCBuildConfiguration; name = Release; buildSettings = {${settings} SWIFT_OPTIMIZATION_LEVEL = \"-O\"; DEBUG_INFORMATION_FORMAT = \"dwarf-with-dsym\";};`);
     return add(`isa = XCConfigurationList; buildConfigurations = (${debug},${release}); defaultConfigurationIsVisible = 0; defaultConfigurationName = Debug;`);
   };
@@ -30,7 +30,8 @@ export function makeProject(directory, bundle, { cocoapods = false } = {}) {
   const test = add(`isa = PBXNativeTarget; buildConfigurationList = ${testConfig}; buildPhases = (${sourcePhase(tests)},${framework([])}); buildRules = (); dependencies = (); name = SDKConsumerTests; productName = SDKConsumerTests; productReference = ${testProduct}; productType = "com.apple.product-type.bundle.ui-testing";`);
   const products = add(`isa = PBXGroup; children = (${appProduct},${testProduct}); name = Products; sourceTree = "<group>";`);
   const group = add(`isa = PBXGroup; children = (${src},${tests},${resource},${products}); sourceTree = "<group>";`);
-  const projectConfig = configList('CLANG_ENABLE_MODULES = YES; ENABLE_TESTING_SEARCH_PATHS = YES; SDKROOT = iphoneos;');
+  // Xcode builds the Swift package for the selected Debug destination.
+  const projectConfig = configList('CLANG_ENABLE_MODULES = YES; ENABLE_TESTING_SEARCH_PATHS = YES; SDKROOT = iphoneos;', ' ONLY_ACTIVE_ARCH = YES;');
   const projectId = add(`isa = PBXProject; attributes = {LastUpgradeCheck = 1600;}; buildConfigurationList = ${projectConfig}; compatibilityVersion = "Xcode 14.0"; developmentRegion = en; knownRegions = (en,Base); mainGroup = ${group}; productRefGroup = ${products}; projectDirPath = ""; projectRoot = ""; packageReferences = (${cocoapods ? '' : pkg}); targets = (${app},${test});`);
   writeFileSync(resolve(project, 'project.pbxproj'), `// !$*UTF8*$!\n{archiveVersion=1;classes={};objectVersion=56;objects={${objects.join('\n')}};rootObject=${projectId};}\n`);
   const ref = (id, name, buildable) => `<BuildableReference BuildableIdentifier="primary" BlueprintIdentifier="${id}" BuildableName="${buildable}" BlueprintName="${name}" ReferencedContainer="container:SDKConsumer.xcodeproj"/>`;
