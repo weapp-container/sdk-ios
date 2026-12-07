@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "sdkVersion": "0.1.0-preview.7.2",
-  "sourceFilesSha256": "f25303d3ffcdff0a8613c57be89841a1e4a39b5f4d9113e973b9ba77dfde3117",
-  "review": "Pin the verified public iOS preview 7.2 archives",
+  "sourceFilesSha256": "41230e160c056fbfd6eff37516df975c9135e590059cd669709606589cffc9d4",
+  "review": "Review the generated Debug Xcode project setting for the selected simulator architecture.",
   "scope": "Current reviewed SDK wrapper source bytes only; this inventory is not build, artifact, device or parity acceptance evidence.",
   "historicalOrigin": {
     "path": "ORIGIN.json",
@@ -353,8 +353,8 @@
     },
     {
       "path": "examples/consumer/make-project.mjs",
-      "sha256": "0e3641a410060273210d7df0fc3d3cecce6857ee767db435dc607423803f0fb0",
-      "size": 6176,
+      "sha256": "5e5382cbe1272671bda02a97646f8c9cb27da0e9a1c6604b2c8e6b8f104e746e",
+      "size": 6314,
       "mode": "100644"
     },
     {
